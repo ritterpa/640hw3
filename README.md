@@ -1,0 +1,37 @@
+# HW3: One Todo App, Three Ways
+
+The same Todo app built in JavaScript, TypeScript, and React + TypeScript.
+Each app supports: add a todo (F1), display the list (F2), mark complete/incomplete (F3),
+delete one todo (F4), and **Clear Completed** (F5). Todos are kept in memory only.
+
+---
+
+## 1. JavaScript Todo
+
+- **Folder:** `javascript-todo/`
+- **Prerequisites:** any modern web browser (Chrome, Edge, Firefox, Safari).
+- **Install / build:** none. This app has no install or build step.
+- **Run:** open `javascript-todo/index.html` in a browser (double-click the file, or drag it into a browser window).
+
+![JavaScript Todo screenshot](javascript-todo/screenshot.png)
+
+---
+
+## 2. TypeScript Todo
+
+_Coming soon._
+
+---
+
+## 3. React + TypeScript Todo
+
+_Coming soon._
+
+---
+
+## Sources and AI Assistance
+
+- Course lesson: [High-Level Programming with JavaScript, TypeScript, and React (Todo App)](https://github.com/nkuase/csc640/blob/main/pdf/2%20High%20level%20languages%20-%20Todo%20app/todo-app.pdf)
+- Course examples: [JavaScript, TypeScript, and React Todo apps](https://github.com/nkuase/csc640/tree/main/code/2%20High%20level%20languages%20-%20Todo%20app)
+- [MDN Web Docs](https://developer.mozilla.org/) — DOM APIs (`createElement`, `replaceChildren`, `dataset`, event delegation).
+- AI assistance: Claude Code (Anthropic) was used to help write the app code and this README. I reviewed and can explain every line.
