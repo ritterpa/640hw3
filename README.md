@@ -19,7 +19,20 @@ delete one todo (F4), and **Clear Completed** (F5). Todos are kept in memory onl
 
 ## 2. TypeScript Todo
 
-_Coming soon._
+- **Folder:** `typescript-todo/`
+- **Prerequisites:** Node.js 18 or newer (developed with Node.js 26.13.1, npm 11.20.0) and any modern web browser.
+- **Install:**
+  ```sh
+  cd typescript-todo
+  npm install
+  ```
+- **Build:** compiles `src/app.ts` to `dist/app.js` with `strict` type checking (see `tsconfig.json`).
+  ```sh
+  npm run build
+  ```
+- **Run:** open `typescript-todo/index.html` in a browser (double-click the file, or drag it into a browser window). No server is needed.
+
+![TypeScript Todo screenshot](typescript-todo/screenshot.png)
 
 ---
 
@@ -34,4 +47,5 @@ _Coming soon._
 - Course lesson: [High-Level Programming with JavaScript, TypeScript, and React (Todo App)](https://github.com/nkuase/csc640/blob/main/pdf/2%20High%20level%20languages%20-%20Todo%20app/todo-app.pdf)
 - Course examples: [JavaScript, TypeScript, and React Todo apps](https://github.com/nkuase/csc640/tree/main/code/2%20High%20level%20languages%20-%20Todo%20app)
 - [MDN Web Docs](https://developer.mozilla.org/) — DOM APIs (`createElement`, `replaceChildren`, `dataset`, event delegation).
+- [TypeScript Handbook](https://www.typescriptlang.org/docs/handbook/intro.html) and [tsconfig reference](https://www.typescriptlang.org/tsconfig/) — interfaces, `readonly`, generics, `strict` mode.
 - AI assistance: Claude Code (Anthropic) was used to help write the app code and this README. I reviewed and can explain every line.

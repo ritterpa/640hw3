@@ -85,11 +85,11 @@ The grader can regrade every row. F1–F5 are the Todo behaviors defined in `HW3
 
 | Row | Done when | Points | Earned |
 |---|---|---:|---|
-| 3-1 | `tsconfig.json` enables `strict`, and the app compiles with no errors using the README steps | 10 | |
-| 3-2 | A `Todo` type; typed parameters and return values; no `any` | 20 | |
-| 3-3 | F1–F5 work, including **Clear Completed**; DOM elements are typed and null-checked, and event handlers are typed | 15 | |
-| 3-4 | Readable typed code; TypeScript features are used where they help, not forced | 5 | |
-| | **Total** | **50** | |
+| 3-1 | `tsconfig.json` enables `strict`, and the app compiles with no errors using the README steps | 10 | 10 |
+| 3-2 | A `Todo` type; typed parameters and return values; no `any` | 20 | 20 |
+| 3-3 | F1–F5 work, including **Clear Completed**; DOM elements are typed and null-checked, and event handlers are typed | 15 | 15 |
+| 3-4 | Readable typed code; TypeScript features are used where they help, not forced | 5 | 5 |
+| | **Total** | **50** | **50** |
 
 ---
 
@@ -113,7 +113,7 @@ The grader can regrade every row. F1–F5 are the Todo behaviors defined in `HW3
 |---|---:|---|
 | 1. Understand the Material | 50 | |
 | 2. JavaScript Todo | 50 | 50 |
-| 3. TypeScript Todo | 50 | |
+| 3. TypeScript Todo | 50 | 50 |
 | 4. React + TypeScript Todo | 50 | |
 | **Total** | **200** | |
 

@@ -1,0 +1,13 @@
+{
+  "name": "typescript-todo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Todo app in TypeScript (HW3)",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2"
+  }
+}
