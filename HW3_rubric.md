@@ -99,11 +99,11 @@ The grader can regrade every row. F1–F5 are the Todo behaviors defined in `HW3
 
 | Row | Done when | Points | Earned |
 |---|---|---:|---|
-| 4-1 | The React + TypeScript project installs and runs using the README steps | 10 | |
-| 4-2 | Components with clear responsibilities: `App` owns the state; separate components for the form, the list, and an item (a similar split is fine) | 15 | |
-| 4-3 | `useState` holds the todos, and updates are immutable (no direct mutation) | 10 | |
-| 4-4 | F1–F5 work, including **Clear Completed**; events flow up through props/callbacks | 15 | |
-| | **Total** | **50** | |
+| 4-1 | The React + TypeScript project installs and runs using the README steps | 10 | 10 |
+| 4-2 | Components with clear responsibilities: `App` owns the state; separate components for the form, the list, and an item (a similar split is fine) | 15 | 15 |
+| 4-3 | `useState` holds the todos, and updates are immutable (no direct mutation) | 10 | 10 |
+| 4-4 | F1–F5 work, including **Clear Completed**; events flow up through props/callbacks | 15 | 15 |
+| | **Total** | **50** | **50** |
 
 ---
 
@@ -114,7 +114,7 @@ The grader can regrade every row. F1–F5 are the Todo behaviors defined in `HW3
 | 1. Understand the Material | 50 | |
 | 2. JavaScript Todo | 50 | 50 |
 | 3. TypeScript Todo | 50 | 50 |
-| 4. React + TypeScript Todo | 50 | |
+| 4. React + TypeScript Todo | 50 | 50 |
 | **Total** | **200** | |
 
 ---
