@@ -48,7 +48,7 @@ The grader can regrade every row. F1–F5 are the Todo behaviors defined in `HW3
 
 **1-2. Low-level to high-level languages:**
 
->
+>Languages evolved from low-level to high-level (machine code -> assembly -> C -> JavaScript/TypeScript) to help programmers manage complexity. Higher-level languages hide details that lower-level languages make you handle yourself, like memory management. With high-level languages, programmers can spend more time focusing on the logic of their application and less time worrying about minute implementation details.
 
 **1-3. JavaScript vs TypeScript vs React:**
 
