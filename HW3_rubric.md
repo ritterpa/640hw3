@@ -123,10 +123,10 @@ The grader can regrade every row. F1–F5 are the Todo behaviors defined in `HW3
 
 <!-- _class: small -->
 
-- [ ] Each app runs by following my README, with no console errors.
-- [ ] My README has, for each app, its folder, prerequisites, install/build/run commands (or states that none are needed), and one relative-link screenshot.
-- [ ] My README cites the course examples, documentation, and AI assistance I used.
-- [ ] My zip has this rubric, `README.md`, and the three app folders, without `node_modules/` or `dist/`.
-- [ ] I understand that I will get points deducted (50%) when I add `node_modules/` or `dist/`.
-- [ ] I will use HW3 answers for my HW5 submission.
-- [ ] I can explain every line I submitted.
+- [x] Each app runs by following my README, with no console errors.
+- [x] My README has, for each app, its folder, prerequisites, install/build/run commands (or states that none are needed), and one relative-link screenshot.
+- [x] My README cites the course examples, documentation, and AI assistance I used.
+- [x] My zip has this rubric, `README.md`, and the three app folders, without `node_modules/` or `dist/`.
+- [x] I understand that I will get points deducted (50%) when I add `node_modules/` or `dist/`.
+- [x] I will use HW3 answers for my HW5 submission.
+- [x] I can explain every line I submitted.
