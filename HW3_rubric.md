@@ -35,12 +35,12 @@ The grader can regrade every row. F1–F5 are the Todo behaviors defined in `HW3
 
 | Row | Done when | Points | Earned |
 |---|---|---:|---|
-| 1-1 | I read the **5 High-level Programming Language** lesson and reviewed the provided JavaScript, TypeScript, and React Todo-app examples | 10 | |
-| 1-2 | I explained, in my own words, why languages evolved from low-level to high-level | 10 | |
-| 1-3 | I compared JavaScript, TypeScript, and React: what each adds and when to use it | 10 | |
-| 1-4 | I explained how type safety improves code quality, with an example | 10 | |
-| 1-5 | I explained how components improve development, with an example | 10 | |
-| | **Total** | **50** | |
+| 1-1 | I read the **5 High-level Programming Language** lesson and reviewed the provided JavaScript, TypeScript, and React Todo-app examples | 10 | 10 |
+| 1-2 | I explained, in my own words, why languages evolved from low-level to high-level | 10 | 10 |
+| 1-3 | I compared JavaScript, TypeScript, and React: what each adds and when to use it | 10 | 10 |
+| 1-4 | I explained how type safety improves code quality, with an example | 10 | 10 |
+| 1-5 | I explained how components improve development, with an example | 10 | 10 |
+| | **Total** | **50** | **50** |
 
 ---
 
@@ -52,15 +52,15 @@ The grader can regrade every row. F1–F5 are the Todo behaviors defined in `HW3
 
 **1-3. JavaScript vs TypeScript vs React:**
 
->
+>JavaScript provides flexibility and allows developers to quickly build applications, while TypeScript builds on JavaScript by adding static typing, which helps catch errors early and improves code maintainability. React adds a component-based architecture that makes applications easier to organize, reuse, and manage. JavaScript is best for smaller projects and quick prototypes, TypeScript is better suited for larger projects requiring type safety, and React is ideal for building interactive applications with reusable components.
 
 **1-4. Type safety:**
 
->
+>Type safety improves code quality by helping developers catch errors before the application runs, rather than discovering them during execution. For example, in TypeScript, defining a variable as a number prevents accidentally assigning a text value to it. This reduces runtime errors, makes code more predictable, and improves maintainability by making it easier for developers to understand how data should be used throughout an application.
 
 **1-5. Components:**
 
->
+>Components improve development by breaking an application into smaller, reusable pieces, making the code easier to organize, maintain, and test. For example, in a Todo application, separate components could handle the task input, task list, and individual tasks. This allows developers to update or reuse one component without having to rewrite or modify the entire application.
 
 ---
 
@@ -111,11 +111,11 @@ The grader can regrade every row. F1–F5 are the Todo behaviors defined in `HW3
 
 | Assignment | Points | Earned |
 |---|---:|---|
-| 1. Understand the Material | 50 | |
+| 1. Understand the Material | 50 | 50 |
 | 2. JavaScript Todo | 50 | 50 |
 | 3. TypeScript Todo | 50 | 50 |
 | 4. React + TypeScript Todo | 50 | 50 |
-| **Total** | **200** | |
+| **Total** | **200** | **200** |
 
 ---
 
